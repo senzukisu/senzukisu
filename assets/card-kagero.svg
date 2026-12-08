@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="210" viewBox="0 0 420 210" shape-rendering="crispEdges">
+<rect x="4" y="4" width="412" height="202" fill="#2b1d12"/>
+<rect x="4" y="4" width="412" height="202" fill="none" stroke="#7a5320" stroke-width="8"/>
+<rect x="12" y="12" width="396" height="186" fill="none" stroke="#c8913a" stroke-width="2" opacity=".35"/>
+<text x="28" y="54" font-family="Consolas, 'Courier New', monospace" font-size="28" font-weight="700" fill="#f2c46b">kagero</text>
+<text x="137.0" y="54" font-family="Consolas, monospace" font-size="16" fill="#bfa47c">陽炎</text>
+<rect x="356" y="30" width="14" height="14" fill="#e2733a"/><text x="350" y="43" text-anchor="end" font-family="Consolas, monospace" font-size="15" fill="#f4e4c1">Rust</text>
+<g font-family="Consolas, 'Courier New', monospace" font-size="16" fill="#f4e4c1"><text x="28" y="96">Pixel-art and sprite-animation editor.</text><text x="28" y="118">Layers, onion skin, spritesheets and Lua</text><text x="28" y="140">scripting.</text></g>
+<g font-family="Consolas, monospace" font-size="14"><rect x="28" y="160" width="95" height="22" fill="#6f9a3c" opacity=".22"/><text x="37" y="176" fill="#a8cf5a">#pixel-art</text><rect x="131.39999999999998" y="160" width="78" height="22" fill="#6f9a3c" opacity=".22"/><text x="140.39999999999998" y="176" fill="#a8cf5a">#gamedev</text><rect x="217.59999999999997" y="160" width="52" height="22" fill="#6f9a3c" opacity=".22"/><text x="226.59999999999997" y="176" fill="#a8cf5a">#egui</text></g>
+</svg>
