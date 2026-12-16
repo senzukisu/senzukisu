@@ -4,15 +4,17 @@
   <a href="https://senzukisu.github.io"><img src="https://img.shields.io/badge/website-senzukisu.github.io-c8913a?style=for-the-badge&labelColor=2b1d12" alt="Website"></a>
   <img src="https://img.shields.io/badge/Rust-main-e2733a?style=for-the-badge&logo=rust&logoColor=white&labelColor=2b1d12" alt="Rust">
   <img src="https://img.shields.io/badge/JavaScript-also-f0d64a?style=for-the-badge&logo=javascript&logoColor=f0d64a&labelColor=2b1d12" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Python-scripts-5ea0e0?style=for-the-badge&logo=python&logoColor=5ea0e0&labelColor=2b1d12" alt="Python">
+  <img src="https://img.shields.io/badge/HTML-sites-e4573d?style=for-the-badge&logo=html5&logoColor=e4573d&labelColor=2b1d12" alt="HTML">
   <img src="https://img.shields.io/badge/Windows-apps-6f9a3c?style=for-the-badge&logo=windows11&logoColor=white&labelColor=2b1d12" alt="Windows">
   <a href="https://senzukisu.github.io/reicod/"><img src="https://img.shields.io/badge/editor-ReiCod-74ade8?style=for-the-badge&labelColor=2b1d12" alt="Editor: ReiCod"></a>
 </p>
 
-<p align="center"><img src="assets/crt.svg" alt="> whoami: senzuki. langs: rust, javascript. projects: reicod, mizu, kagero, kiseki" width="100%"></p>
+<p align="center"><img src="assets/crt.svg" alt="> whoami: senzuki. langs: rust, javascript, python, html. projects: reicod, mizu, kagero, kiseki" width="100%"></p>
 
 ### hey 👋
 
-I'm Senzuki. I mostly write **Rust**, and **JavaScript** when the job calls for it.
+I'm Senzuki. I mostly write **Rust**, **JavaScript** when the job calls for it, **Python** for scripts and **HTML** for sites.
 I make Windows apps that open fast and don't phone home.
 These days I write them in **[ReiCod](https://senzukisu.github.io/reicod/)**, a code editor I built for myself.
 
