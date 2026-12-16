@@ -14,7 +14,7 @@
 
 I'm Senzuki. I mostly write **Rust**, and **JavaScript** when the job calls for it.
 I make Windows apps that open fast and don't phone home.
-These days I write all of them in **[ReiCod](https://senzukisu.github.io/reicod/)**, the code editor I built for myself.
+These days I write them in **[ReiCod](https://senzukisu.github.io/reicod/)**, a code editor I built for myself.
 
 My little corner of the internet lives at **[senzukisu.github.io](https://senzukisu.github.io)**. It has a terminal you can type into and an airship parade if you know the code.
 
@@ -23,7 +23,7 @@ My little corner of the internet lives at **[senzukisu.github.io](https://senzuk
 ### what I'm building
 
 <p align="center">
-  <a href="https://senzukisu.github.io/reicod/"><img src="assets/card-reicod.svg" alt="ReiCod: a native code editor with linked notes" width="49%"></a>
+  <a href="https://senzukisu.github.io/reicod/"><img src="assets/card-reicod.svg" alt="ReiCod: a native code editor with linked notes, now updated in itself" width="49%"></a>
   <a href="https://github.com/senzukisu/mizu"><img src="assets/card-mizu.svg" alt="Mizu: a fast, privacy-first Windows browser" width="49%"></a>
   <a href="https://github.com/senzukisu/kagero"><img src="assets/card-kagero.svg" alt="Kagero: pixel-art and sprite-animation editor" width="49%"></a>
   <a href="https://github.com/senzukisu/Kiseki"><img src="assets/card-kiseki.svg" alt="Kiseki: Snap Tap (SOCD) for any keyboard" width="49%"></a>
@@ -31,7 +31,7 @@ My little corner of the internet lives at **[senzukisu.github.io](https://senzuk
 
 <p align="center">
   <a href="https://senzukisu.github.io/reicod/"><img src="https://img.shields.io/badge/made%20with-ReiCod-74ade8" alt="Made with ReiCod"></a><br>
-  <sub>all four are written in ReiCod. yes, ReiCod is built in itself</sub>
+  <sub>ReiCod started out in other editors. once it could open its own source, every update since has been written in ReiCod itself</sub>
 </p>
 
 <img src="assets/divider.svg" alt="" width="100%">
@@ -42,7 +42,7 @@ My little corner of the internet lives at **[senzukisu.github.io](https://senzuk
 - ⚙️ if it takes more than a second to open, I take it personally
 - 🎨 I made a whole pixel-art editor because I wanted to draw sprites
 - 🌐 I made a whole browser because I wanted fewer ads
-- ✍️ I made a whole code editor because I wanted my notes next to my code. then I wrote everything else in it
+- ✍️ I made a whole code editor because I wanted my notes next to my code. I built it in other IDEs until it was good enough to take over, and now it updates itself, sort of
 - 🛠️ "I'll just fix one small thing" is how most of my projects started
 
 <details>
